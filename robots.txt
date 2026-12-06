@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.morettiodontologia.com.br/sitemap.xml
